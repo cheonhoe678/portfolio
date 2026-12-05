@@ -20,7 +20,11 @@
     {"week": 4, "title": "반도체 품질 현황 SQL 앱 — 내 주제로",
      "line": "시험 · 공정 · 센서 엑셀을 넣으면 튀는 달과 원인 설비가 SQL과 함께 나옵니다",
      "judgment": "AI가 낸 숫자를 그대로 믿는 것을 가장 나쁜 실수로 정했다. 질문 여섯 개를 앱 밖에서 다시 계산해 행 수 · 첫 행 · 마지막 행까지 대조했고 모두 같았다. 다만 설비 묶음은 앱이 못 찾아서, EQ16~EQ23을 직접 묶어 세어 28건 중 23건(82%)임을 확인했다.",
-     "url": "https://my-app-beryl-ten-47.vercel.app/", "img": "img/w4.png"}
+     "url": "https://my-app-beryl-ten-47.vercel.app/", "img": "img/w4.png"},
+    {"week": 5, "title": "게임 운영 주간·월간 판정 대시보드",
+     "line": "합성 데이터로 만든 시연으로, 게임 운영의 주간 · 월간 지표가 지난 주기 대비 «유의한 변화»인지 «노이즈»인지 공식으로 판정해 보여 주는 대시보드입니다 https://my-analytics-report.vercel.app/index.html",
+     "judgment": "변화 판정은 공식으로만 하고, 기준값은 코드에 넣지 않았다. 합성 데이터에 심은 변화는 결제율(PUR 1.95%→2.17%)만 «유의한 변화»로 잡혔고, 같이 움직이게 심은 PU(+8.3%) · ARPDAU(+6.5%) · 매출(+3.9%)은 «노이즈»로 나왔다. 직전 12주에 이벤트 주가 섞여 평소 폭이 넓어진 탓일 수 있어서, 이 «노이즈»는 «변화 없음»이 아니라고 한계로 기록했다.",
+     "ai": ["Claude Code", "Vercel"], "url": "https://my-analytics-report.vercel.app/index.html", "img": "img/w6.png"}
   ],
   "proposal": null
 }
